@@ -881,6 +881,34 @@
                 "deprecation_date": null
             },
             {
+                "label": "Qwen/Qwen3-ASR-1.7B",
+                "name": {
+                    "en": "Qwen Qwen3 ASR 1.7B",
+                    "fr": "Qwen Qwen3 ASR 1.7B"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/openai-svgrepo-com.svg?_wwcv=1778299695154",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": null,
+                    "output": null
+                },
+                "capabilities": [
+                    "audio_input"
+                ],
+                "categories": [
+                    "transcription"
+                ],
+                "input_formats": [
+                    "audio"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": null,
+                "deprecation_date": null
+            },
+            {
                 "label": "gpt-image-2.6-flare",
                 "name": {
                     "en": "GPT Image 2.6 Flare",
@@ -3326,6 +3354,42 @@
                 "deprecation_date": null
             },
             {
+                "label": "ministral-14b-2512",
+                "name": {
+                    "en": "Ministral 14B",
+                    "fr": "Ministral 14B"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 262144,
+                    "output": 262144
+                },
+                "capabilities": [
+                    "vision",
+                    "function_calling"
+                ],
+                "categories": [
+                    "chat"
+                ],
+                "input_formats": [
+                    "text",
+                    "image"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 0.2,
+                        "output": 0.2,
+                        "cache_read": 0.02
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
                 "label": "ministral-8b-2512",
                 "name": {
                     "en": "Ministral 8B",
@@ -3438,10 +3502,10 @@
                 "deprecation_date": null
             },
             {
-                "label": "glm-5-2",
+                "label": "zai-glm-5",
                 "name": {
-                    "en": "Glm 5.2",
-                    "fr": "Glm 5.2"
+                    "en": "Zai Glm 5",
+                    "fr": "Zai Glm 5"
                 },
                 "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
                 "llm_config": "default",
@@ -3475,10 +3539,10 @@
                 "deprecation_date": null
             },
             {
-                "label": "zai-glm-5",
+                "label": "deepseek-v4-1-flash-1017",
                 "name": {
-                    "en": "Zai Glm 5",
-                    "fr": "Zai Glm 5"
+                    "en": "Deepseek v4 1 Flash",
+                    "fr": "Deepseek v4 1 Flash"
                 },
                 "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
                 "llm_config": "default",
@@ -3488,6 +3552,7 @@
                     "output": 131072
                 },
                 "capabilities": [
+                    "vision",
                     "function_calling",
                     "reasoning",
                     "prompt_caching"
@@ -3497,16 +3562,17 @@
                     "reasoning"
                 ],
                 "input_formats": [
-                    "text"
+                    "text",
+                    "image"
                 ],
                 "output_formats": [
                     "text"
                 ],
                 "pricing": {
                     "1m_tokens": {
-                        "input": 1.4,
-                        "output": 4.4,
-                        "cache_read": 0.14
+                        "input": 0.3,
+                        "output": 1.2,
+                        "cache_read": 0.007
                     }
                 },
                 "deprecation_date": null
