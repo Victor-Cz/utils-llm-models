@@ -11,6 +11,50 @@
         },
         "models": [
             {
+                "label": "gpt-6.3-astra",
+                "name": {
+                    "en": "GPT 6.3 Astra",
+                    "fr": "GPT 6.3 Astra"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/openai-svgrepo-com.svg?_wwcv=1778299695154",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 922000,
+                    "output": 128000
+                },
+                "capabilities": [
+                    "vision",
+                    "function_calling",
+                    "audio_input",
+                    "pdf_input",
+                    "reasoning",
+                    "prompt_caching"
+                ],
+                "categories": [
+                    "chat",
+                    "reasoning"
+                ],
+                "input_formats": [
+                    "text",
+                    "image",
+                    "audio",
+                    "pdf"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 8,
+                        "output": 40,
+                        "cache_write": 10,
+                        "cache_read": 0.4
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
                 "label": "gpt-6.2-astra",
                 "name": {
                     "en": "GPT 6.2 Astra",
@@ -2781,6 +2825,48 @@
                 "deprecation_date": null
             },
             {
+                "label": "gemini-nano-banana-3",
+                "name": {
+                    "en": "Gemini Nano Banana 3",
+                    "fr": "Gemini Nano Banana 3"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Google_Gemini_icon_2025.svg?_wwcv=1778299695150",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 131072,
+                    "output": 65536
+                },
+                "capabilities": [
+                    "vision",
+                    "pdf_input",
+                    "reasoning"
+                ],
+                "categories": [
+                    "reasoning",
+                    "image"
+                ],
+                "input_formats": [
+                    "text"
+                ],
+                "output_formats": [
+                    "image"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 1.5,
+                        "output": 7.5
+                    },
+                    "per_image": {
+                        "output": 0.0336
+                    },
+                    "image_tokens": {
+                        "output": 30
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
                 "label": "gemini-3-flash-preview",
                 "name": {
                     "en": "Gemini 3 Flash Preview",
@@ -3049,6 +3135,72 @@
                     "1m_tokens": {
                         "input": 1.5,
                         "output": 9
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "gemini-transcribe-live-1",
+                "name": {
+                    "en": "Gemini Transcribe Live 1",
+                    "fr": "Gemini Transcribe Live 1"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Google_Gemini_icon_2025.svg?_wwcv=1778299695150",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 32768,
+                    "output": 8192
+                },
+                "capabilities": [
+                    "audio_input"
+                ],
+                "categories": [
+                    "transcription"
+                ],
+                "input_formats": [
+                    "audio"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 2.5,
+                        "output": 15
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "gemini-transcribe-1",
+                "name": {
+                    "en": "Gemini Transcribe 1",
+                    "fr": "Gemini Transcribe 1"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Google_Gemini_icon_2025.svg?_wwcv=1778299695150",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 1048576,
+                    "output": 262144
+                },
+                "capabilities": [
+                    "audio_input"
+                ],
+                "categories": [
+                    "transcription"
+                ],
+                "input_formats": [
+                    "audio"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 1.25,
+                        "output": 7.5
                     }
                 },
                 "deprecation_date": null
@@ -4096,11 +4248,11 @@
                 ],
                 "pricing": {
                     "per_second": {
-                        "output": 0.14,
+                        "output": 0.2,
                         "by_resolution": {
-                            "480p": 0.035,
-                            "720p": 0.07,
-                            "1080p": 0.14
+                            "480p": 0.05,
+                            "720p": 0.1,
+                            "1080p": 0.2
                         }
                     }
                 },
