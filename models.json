@@ -1282,6 +1282,42 @@
                 "deprecation_date": null
             },
             {
+                "label": "gpt-live-1.2",
+                "name": {
+                    "en": "GPT Live 1.2",
+                    "fr": "GPT Live 1.2"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/openai-svgrepo-com.svg?_wwcv=1778299695154",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": null,
+                    "output": null
+                },
+                "capabilities": [
+                    "function_calling",
+                    "audio_input",
+                    "audio_output"
+                ],
+                "categories": [
+                    "realtime"
+                ],
+                "input_formats": [
+                    "text",
+                    "audio"
+                ],
+                "output_formats": [
+                    "text",
+                    "audio"
+                ],
+                "pricing": {
+                    "per_minute": {
+                        "input": 0.05
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
                 "label": "gpt-live-1.1",
                 "name": {
                     "en": "GPT Live 1.1",
@@ -3173,6 +3209,51 @@
                 "deprecation_date": null
             },
             {
+                "label": "gemini-live-duplex-1",
+                "name": {
+                    "en": "Gemini Live Duplex 1",
+                    "fr": "Gemini Live Duplex 1"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Google_Gemini_icon_2025.svg?_wwcv=1778299695150",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": null,
+                    "output": null
+                },
+                "capabilities": [
+                    "vision",
+                    "function_calling",
+                    "audio_input",
+                    "audio_output",
+                    "reasoning",
+                    "prompt_caching"
+                ],
+                "categories": [
+                    "reasoning",
+                    "realtime"
+                ],
+                "input_formats": [
+                    "text",
+                    "audio"
+                ],
+                "output_formats": [
+                    "text",
+                    "audio"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 1.5,
+                        "output": 7.5,
+                        "cache_read": 0.075
+                    },
+                    "per_minute": {
+                        "input": 0.09
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
                 "label": "gemini-transcribe-1",
                 "name": {
                     "en": "Gemini Transcribe 1",
@@ -3201,6 +3282,48 @@
                     "1m_tokens": {
                         "input": 1.25,
                         "output": 7.5
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "gemini-live-1",
+                "name": {
+                    "en": "Gemini Live 1",
+                    "fr": "Gemini Live 1"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Google_Gemini_icon_2025.svg?_wwcv=1778299695150",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 131072,
+                    "output": 65536
+                },
+                "capabilities": [
+                    "vision",
+                    "function_calling",
+                    "audio_input",
+                    "audio_output",
+                    "reasoning",
+                    "prompt_caching"
+                ],
+                "categories": [
+                    "reasoning",
+                    "realtime"
+                ],
+                "input_formats": [
+                    "text",
+                    "audio"
+                ],
+                "output_formats": [
+                    "text",
+                    "audio"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 0.75,
+                        "output": 4.5,
+                        "cache_read": 0.0375
                     }
                 },
                 "deprecation_date": null
@@ -3244,6 +3367,49 @@
                     },
                     "image_tokens": {
                         "output": 120
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "gemini-helium",
+                "name": {
+                    "en": "Gemini Helium",
+                    "fr": "Gemini Helium"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Google_Gemini_icon_2025.svg?_wwcv=1778299695150",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 1048576,
+                    "output": 1048576
+                },
+                "capabilities": [
+                    "vision",
+                    "function_calling",
+                    "audio_input",
+                    "pdf_input",
+                    "reasoning",
+                    "prompt_caching"
+                ],
+                "categories": [
+                    "chat",
+                    "reasoning"
+                ],
+                "input_formats": [
+                    "text",
+                    "image",
+                    "audio",
+                    "pdf"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 1.5,
+                        "output": 7.5,
+                        "cache_read": 0.075
                     }
                 },
                 "deprecation_date": null
@@ -3555,6 +3721,162 @@
                         "input": 1.4,
                         "output": 4.4,
                         "cache_read": 0.14
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "mistral-5-0-flash",
+                "name": {
+                    "en": "Mistral 5.0 Flash",
+                    "fr": "Mistral 5.0 Flash"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 1048576,
+                    "output": 256000
+                },
+                "capabilities": [
+                    "vision",
+                    "function_calling",
+                    "reasoning",
+                    "prompt_caching"
+                ],
+                "categories": [
+                    "chat",
+                    "reasoning"
+                ],
+                "input_formats": [
+                    "text",
+                    "image"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 0.21,
+                        "output": 0.6,
+                        "cache_read": 0.025
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "mistral-5-flash",
+                "name": {
+                    "en": "Mistral 5 Flash",
+                    "fr": "Mistral 5 Flash"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 1048576,
+                    "output": 256000
+                },
+                "capabilities": [
+                    "vision",
+                    "function_calling",
+                    "reasoning",
+                    "prompt_caching"
+                ],
+                "categories": [
+                    "chat",
+                    "reasoning"
+                ],
+                "input_formats": [
+                    "text",
+                    "image"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 0.21,
+                        "output": 0.6,
+                        "cache_read": 0.025
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "mistral-5-0-nano",
+                "name": {
+                    "en": "Mistral 5.0 Nano",
+                    "fr": "Mistral 5.0 Nano"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 1048576,
+                    "output": 256000
+                },
+                "capabilities": [
+                    "vision",
+                    "function_calling",
+                    "reasoning",
+                    "prompt_caching"
+                ],
+                "categories": [
+                    "chat",
+                    "reasoning"
+                ],
+                "input_formats": [
+                    "text",
+                    "image"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 0.105,
+                        "output": 0.3,
+                        "cache_read": 0.0125
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "mistral-5-nano",
+                "name": {
+                    "en": "Mistral 5 Nano",
+                    "fr": "Mistral 5 Nano"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 1048576,
+                    "output": 256000
+                },
+                "capabilities": [
+                    "vision",
+                    "function_calling",
+                    "reasoning",
+                    "prompt_caching"
+                ],
+                "categories": [
+                    "chat",
+                    "reasoning"
+                ],
+                "input_formats": [
+                    "text",
+                    "image"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 0.105,
+                        "output": 0.3,
+                        "cache_read": 0.0125
                     }
                 },
                 "deprecation_date": null
@@ -4125,6 +4447,41 @@
             "model_docs": "https://replicate.com/explore"
         },
         "models": [
+            {
+                "label": "kling-v4.5-preview",
+                "name": {
+                    "en": "Kling v4.5 Preview",
+                    "fr": "Kling v4.5 Preview"
+                },
+                "logo": "",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": null,
+                    "output": null
+                },
+                "capabilities": [],
+                "categories": [
+                    "video"
+                ],
+                "input_formats": [
+                    "text",
+                    "image"
+                ],
+                "output_formats": [
+                    "video"
+                ],
+                "pricing": {
+                    "per_second": {
+                        "output": 0.197,
+                        "by_resolution": {
+                            "480p": 0.049,
+                            "1080p": 0.197
+                        }
+                    }
+                },
+                "deprecation_date": null
+            },
             {
                 "label": "h3",
                 "name": {
