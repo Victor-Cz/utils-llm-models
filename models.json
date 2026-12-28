@@ -55,6 +55,50 @@
                 "deprecation_date": null
             },
             {
+                "label": "gpt-6.3-astra-law",
+                "name": {
+                    "en": "GPT 6.3 Astra Law",
+                    "fr": "GPT 6.3 Astra Law"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/openai-svgrepo-com.svg?_wwcv=1778299695154",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 922000,
+                    "output": 128000
+                },
+                "capabilities": [
+                    "vision",
+                    "function_calling",
+                    "audio_input",
+                    "pdf_input",
+                    "reasoning",
+                    "prompt_caching"
+                ],
+                "categories": [
+                    "chat",
+                    "reasoning"
+                ],
+                "input_formats": [
+                    "text",
+                    "image",
+                    "audio",
+                    "pdf"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "1m_tokens": {
+                        "input": 8,
+                        "output": 40,
+                        "cache_write": 10,
+                        "cache_read": 0.4
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
                 "label": "gpt-6.2-astra",
                 "name": {
                     "en": "GPT 6.2 Astra",
@@ -1592,10 +1636,10 @@
         },
         "models": [
             {
-                "label": "claude-opus-5-5",
+                "label": "claude-opus-5-6",
                 "name": {
-                    "en": "Claude Opus 5.5",
-                    "fr": "Claude Opus 5.5"
+                    "en": "Claude Opus 5.6",
+                    "fr": "Claude Opus 5.6"
                 },
                 "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Claude_AI_symbol.svg?_wwcv=1778299695158",
                 "llm_config": "default",
@@ -1634,10 +1678,10 @@
                 "deprecation_date": null
             },
             {
-                "label": "claude-sonnet-5-5",
+                "label": "claude-sonnet-5-6",
                 "name": {
-                    "en": "Claude Sonnet 5.5",
-                    "fr": "Claude Sonnet 5.5"
+                    "en": "Claude Sonnet 5.6",
+                    "fr": "Claude Sonnet 5.6"
                 },
                 "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Claude_AI_symbol.svg?_wwcv=1778299695158",
                 "llm_config": "default",
@@ -3607,7 +3651,7 @@
                     "1m_tokens": {
                         "input": 1.4,
                         "output": 4.4,
-                        "cache_read": 0.14
+                        "cache_read": 0.18
                     }
                 },
                 "deprecation_date": null
@@ -3931,7 +3975,7 @@
                 "description": null,
                 "context_window": {
                     "input": 1048576,
-                    "output": 1048576
+                    "output": 262144
                 },
                 "capabilities": [
                     "vision",
@@ -3970,7 +4014,7 @@
                 "description": null,
                 "context_window": {
                     "input": 1048576,
-                    "output": 1048576
+                    "output": 262144
                 },
                 "capabilities": [
                     "vision",
@@ -4107,6 +4151,134 @@
                 "deprecation_date": null
             },
             {
+                "label": "voxtral-mini-transcribe-3-1",
+                "name": {
+                    "en": "Voxtral Mini Transcribe 3.1",
+                    "fr": "Voxtral Mini Transcribe 3.1"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 65536,
+                    "output": null
+                },
+                "capabilities": [
+                    "audio_input"
+                ],
+                "categories": [
+                    "transcription"
+                ],
+                "input_formats": [
+                    "audio"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "per_minute": {
+                        "input": 0.0035
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "voxtral-mini-transcribe-realtime-3-1",
+                "name": {
+                    "en": "Voxtral Mini Transcribe Realtime 3.1",
+                    "fr": "Voxtral Mini Transcribe Realtime 3.1"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 65536,
+                    "output": null
+                },
+                "capabilities": [
+                    "audio_input"
+                ],
+                "categories": [
+                    "transcription"
+                ],
+                "input_formats": [
+                    "audio"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "per_minute": {
+                        "input": 0.008
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "voxtral-mini-tts-3-1",
+                "name": {
+                    "en": "Voxtral Mini TTS 3.1",
+                    "fr": "Voxtral Mini TTS 3.1"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 4096,
+                    "output": null
+                },
+                "capabilities": [
+                    "audio_output"
+                ],
+                "categories": [
+                    "speech"
+                ],
+                "input_formats": [
+                    "text"
+                ],
+                "output_formats": [
+                    "audio"
+                ],
+                "pricing": {
+                    "per_1m_characters": {
+                        "input": 13
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
+                "label": "voxtral-small-transcribe-3-1",
+                "name": {
+                    "en": "Voxtral Small Transcribe 3.1",
+                    "fr": "Voxtral Small Transcribe 3.1"
+                },
+                "logo": "https://cdn.weweb.io/designs/4c5017e4-0989-4b03-a0f8-dc7e566a1944/sections/Mistral_AI_logo_(2025–).svg?_wwcv=1778299695167",
+                "llm_config": "default",
+                "description": null,
+                "context_window": {
+                    "input": 65536,
+                    "output": null
+                },
+                "capabilities": [
+                    "audio_input"
+                ],
+                "categories": [
+                    "transcription"
+                ],
+                "input_formats": [
+                    "audio"
+                ],
+                "output_formats": [
+                    "text"
+                ],
+                "pricing": {
+                    "per_minute": {
+                        "input": 0.004
+                    }
+                },
+                "deprecation_date": null
+            },
+            {
                 "label": "mistral-large-3",
                 "name": {
                     "en": "Mistral Large 3",
@@ -4152,7 +4324,7 @@
                 "llm_config": "default",
                 "description": null,
                 "context_window": {
-                    "input": 262144,
+                    "input": 131072,
                     "output": 131072
                 },
                 "capabilities": [
